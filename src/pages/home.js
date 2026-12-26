@@ -50,19 +50,6 @@ export default function home(main) {
     </div>
   </section>
 
-  <section class="section clients" id="clients" aria-labelledby="clientsTitle">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2 class="h-lg" id="clientsTitle" data-reveal>Clients, consultants and contractors</h2>
-        <p class="lead" data-reveal>The organisations behind the projects I have modelled, detailed and coordinated.</p>
-      </div>
-      ${logoGroups.map((g) => `<div class="logo-row">
-        <div class="logo-row__head" data-reveal><h3>${g.title}</h3><p class="label">${g.keys.length} logos</p>${g.also.length ? `<p class="logo-row__also">Also worked with: ${g.also.join(", ")}</p>` : ""}</div>
-        <div class="logo-grid" style="--cols:${cols(g.keys.length)}">${g.keys.map((k) => `<div class="logo-card" data-reveal><img src="${logos[k].src}" alt="${logos[k].name}" loading="lazy"><span>${logos[k].name}</span></div>`).join("")}</div>
-      </div>`).join("")}
-    </div>
-  </section>
-
   <section class="section" id="work" aria-labelledby="workTitle">
     <div class="wrap">
       <div class="sec-head">
@@ -116,6 +103,19 @@ export default function home(main) {
         <p class="label">Software</p>
         <div class="tools__list">${software.map((s) => `<span class="chip">${s}</span>`).join("")}</div>
       </div>
+    </div>
+  </section>
+
+  <section class="section clients" id="clients" aria-labelledby="clientsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h-lg" id="clientsTitle" data-reveal>Clients, consultants and contractors</h2>
+        <p class="lead" data-reveal>The organisations behind the projects I have modelled, detailed and coordinated.</p>
+      </div>
+      ${logoGroups.map((g) => `<div class="logo-row">
+        <div class="logo-row__head" data-reveal><h3>${g.title}</h3><p class="label">${g.keys.length} logos</p>${g.also.length ? `<p class="logo-row__also">Also worked with: ${g.also.join(", ")}</p>` : ""}</div>
+        <div class="logo-grid" style="--cols:${cols(g.keys.length)}">${g.keys.map((k) => `<div class="logo-card" data-reveal><img src="${logos[k].src}" alt="${logos[k].name}" loading="lazy"><span>${logos[k].name}</span></div>`).join("")}</div>
+      </div>`).join("")}
     </div>
   </section>`;
 
